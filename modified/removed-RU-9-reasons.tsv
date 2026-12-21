@@ -1,0 +1,141 @@
+word	category	reason
+a	letter	single letter (letter name), not a word in running text
+b	letter	single letter (letter name), not a word in running text
+bnp	abbr	abbreviation, unit, symbol or code (no vowel)
+bvd	abbr	abbreviation, unit, symbol or code (no vowel)
+bz	abbr	abbreviation, unit, symbol or code (no vowel)
+c	letter	single letter (letter name), not a word in running text
+cg	abbr	abbreviation, unit, symbol or code (no vowel)
+cl	abbr	abbreviation, unit, symbol or code (no vowel)
+cm	abbr	abbreviation, unit, symbol or code (no vowel)
+cpr	abbr	abbreviation, unit, symbol or code (no vowel)
+csv	abbr	abbreviation, unit, symbol or code (no vowel)
+cvr	abbr	abbreviation, unit, symbol or code (no vowel)
+d	letter	single letter (letter name), not a word in running text
+db	abbr	abbreviation, unit, symbol or code (no vowel)
+ddts	abbr	abbreviation, unit, symbol or code (no vowel)
+dg	abbr	abbreviation, unit, symbol or code (no vowel)
+dl	abbr	abbreviation, unit, symbol or code (no vowel)
+dm	abbr	abbreviation, unit, symbol or code (no vowel)
+dtp	abbr	abbreviation, unit, symbol or code (no vowel)
+e	letter	single letter (letter name), not a word in running text
+f	letter	single letter (letter name), not a word in running text
+fm	abbr	abbreviation, unit, symbol or code (no vowel)
+ftp	abbr	abbreviation, unit, symbol or code (no vowel)
+fx	abbr	abbreviation, unit, symbol or code (no vowel)
+g	letter	single letter (letter name), not a word in running text
+h	letter	single letter (letter name), not a word in running text
+hd	abbr	abbreviation, unit, symbol or code (no vowel)
+hdtv	abbr	abbreviation, unit, symbol or code (no vowel)
+hf	abbr	abbreviation, unit, symbol or code (no vowel)
+hfs	abbr	abbreviation, unit, symbol or code (no vowel)
+hg	abbr	abbreviation, unit, symbol or code (no vowel)
+hh	abbr	abbreviation, unit, symbol or code (no vowel)
+hhx	abbr	abbreviation, unit, symbol or code (no vowel)
+hk	abbr	abbreviation, unit, symbol or code (no vowel)
+hl	abbr	abbreviation, unit, symbol or code (no vowel)
+hpv	abbr	abbreviation, unit, symbol or code (no vowel)
+hr	abbr	abbreviation, unit, symbol or code (no vowel)
+html	abbr	abbreviation, unit, symbol or code (no vowel)
+http	abbr	abbreviation, unit, symbol or code (no vowel)
+https	abbr	abbreviation, unit, symbol or code (no vowel)
+htx	abbr	abbreviation, unit, symbol or code (no vowel)
+j	letter	single letter (letter name), not a word in running text
+jdk	abbr	abbreviation, unit, symbol or code (no vowel)
+k	letter	single letter (letter name), not a word in running text
+kb	abbr	abbreviation, unit, symbol or code (no vowel)
+kbm	abbr	abbreviation, unit, symbol or code (no vowel)
+kbq	abbr	abbreviation, unit, symbol or code (no vowel)
+kg	abbr	abbreviation, unit, symbol or code (no vowel)
+kgm	abbr	abbreviation, unit, symbol or code (no vowel)
+khz	abbr	abbreviation, unit, symbol or code (no vowel)
+kj	abbr	abbreviation, unit, symbol or code (no vowel)
+km	abbr	abbreviation, unit, symbol or code (no vowel)
+kt	abbr	abbreviation, unit, symbol or code (no vowel)
+kv	abbr	abbreviation, unit, symbol or code (no vowel)
+kvm	abbr	abbreviation, unit, symbol or code (no vowel)
+kvp	abbr	abbreviation, unit, symbol or code (no vowel)
+kw	abbr	abbreviation, unit, symbol or code (no vowel)
+kwh	abbr	abbreviation, unit, symbol or code (no vowel)
+l	letter	single letter (letter name), not a word in running text
+lbs	abbr	abbreviation, unit, symbol or code (no vowel)
+lgbt	abbr	abbreviation, unit, symbol or code (no vowel)
+lgbtq	abbr	abbreviation, unit, symbol or code (no vowel)
+ln	abbr	abbreviation, unit, symbol or code (no vowel)
+lt	abbr	abbreviation, unit, symbol or code (no vowel)
+m	letter	single letter (letter name), not a word in running text
+mb	abbr	abbreviation, unit, symbol or code (no vowel)
+mcrpc	abbr	abbreviation, unit, symbol or code (no vowel)
+mdf	abbr	abbreviation, unit, symbol or code (no vowel)
+mf	abbr	abbreviation, unit, symbol or code (no vowel)
+mg	abbr	abbreviation, unit, symbol or code (no vowel)
+mh	abbr	abbreviation, unit, symbol or code (no vowel)
+ml	abbr	abbreviation, unit, symbol or code (no vowel)
+mm	abbr	abbreviation, unit, symbol or code (no vowel)
+mmhg	abbr	abbreviation, unit, symbol or code (no vowel)
+mpv	abbr	abbreviation, unit, symbol or code (no vowel)
+ms	abbr	abbreviation, unit, symbol or code (no vowel)
+msv	abbr	abbreviation, unit, symbol or code (no vowel)
+mv	abbr	abbreviation, unit, symbol or code (no vowel)
+mw	abbr	abbreviation, unit, symbol or code (no vowel)
+n	letter	single letter (letter name), not a word in running text
+nf	abbr	abbreviation, unit, symbol or code (no vowel)
+ng	abbr	abbreviation, unit, symbol or code (no vowel)
+nl	abbr	abbreviation, unit, symbol or code (no vowel)
+nm	abbr	abbreviation, unit, symbol or code (no vowel)
+ns	abbr	abbreviation, unit, symbol or code (no vowel)
+nsv	abbr	abbreviation, unit, symbol or code (no vowel)
+o	letter	single letter (letter name), not a word in running text
+p	letter	single letter (letter name), not a word in running text
+pcb	abbr	abbreviation, unit, symbol or code (no vowel)
+pcbs	abbr	abbreviation, unit, symbol or code (no vowel)
+pd	abbr	abbreviation, unit, symbol or code (no vowel)
+pf	abbr	abbreviation, unit, symbol or code (no vowel)
+ph	abbr	abbreviation, unit, symbol or code (no vowel)
+pkb	abbr	abbreviation, unit, symbol or code (no vowel)
+pl	abbr	abbreviation, unit, symbol or code (no vowel)
+pm	abbr	abbreviation, unit, symbol or code (no vowel)
+pms	abbr	abbreviation, unit, symbol or code (no vowel)
+ppb	abbr	abbreviation, unit, symbol or code (no vowel)
+ppm	abbr	abbreviation, unit, symbol or code (no vowel)
+pps	abbr	abbreviation, unit, symbol or code (no vowel)
+prs	abbr	abbreviation, unit, symbol or code (no vowel)
+ps	abbr	abbreviation, unit, symbol or code (no vowel)
+ptsd	abbr	abbreviation, unit, symbol or code (no vowel)
+pvcs	abbr	abbreviation, unit, symbol or code (no vowel)
+q	letter	single letter (letter name), not a word in running text
+r	letter	single letter (letter name), not a word in running text
+rpm	abbr	abbreviation, unit, symbol or code (no vowel)
+rtf	abbr	abbreviation, unit, symbol or code (no vowel)
+s	letter	single letter (letter name), not a word in running text
+sdp	abbr	abbreviation, unit, symbol or code (no vowel)
+shtml	abbr	abbreviation, unit, symbol or code (no vowel)
+smv	abbr	abbreviation, unit, symbol or code (no vowel)
+stx	abbr	abbreviation, unit, symbol or code (no vowel)
+sxw	abbr	abbreviation, unit, symbol or code (no vowel)
+t	letter	single letter (letter name), not a word in running text
+tg	abbr	abbreviation, unit, symbol or code (no vowel)
+txt	abbr	abbreviation, unit, symbol or code (no vowel)
+u	letter	single letter (letter name), not a word in running text
+v	letter	single letter (letter name), not a word in running text
+vj	abbr	abbreviation, unit, symbol or code (no vowel)
+vm	abbr	abbreviation, unit, symbol or code (no vowel)
+vpn	abbr	abbreviation, unit, symbol or code (no vowel)
+vr	abbr	abbreviation, unit, symbol or code (no vowel)
+vvm	abbr	abbreviation, unit, symbol or code (no vowel)
+vvs	abbr	abbreviation, unit, symbol or code (no vowel)
+w	letter	single letter (letter name), not a word in running text
+www	abbr	abbreviation, unit, symbol or code (no vowel)
+x	letter	single letter (letter name), not a word in running text
+xkcd	abbr	abbreviation, unit, symbol or code (no vowel)
+xkcds	abbr	abbreviation, unit, symbol or code (no vowel)
+xml	abbr	abbreviation, unit, symbol or code (no vowel)
+xsl	abbr	abbreviation, unit, symbol or code (no vowel)
+xst	abbr	abbreviation, unit, symbol or code (no vowel)
+xv	abbr	abbreviation, unit, symbol or code (no vowel)
+xx	abbr	abbreviation, unit, symbol or code (no vowel)
+xxv	abbr	abbreviation, unit, symbol or code (no vowel)
+xxx	abbr	abbreviation, unit, symbol or code (no vowel)
+y	letter	single letter (letter name), not a word in running text
+z	letter	single letter (letter name), not a word in running text
+æ	letter	single letter (letter name), not a word in running text
